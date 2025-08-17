@@ -1,0 +1,145 @@
+<mvc:View controllerName="project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:form="sap.ui.layout.form">>
+
+  <Page id="page" title="Skill Engagement Registration">
+    <content>
+    
+    <ScrollContainer height="100%" vertical="true">
+      <VBox>
+          <Button text="DASHBOARD" press="onNext"></Button>
+      </VBox>
+
+     <form:SimpleForm>
+
+        <Label text="Full Name" />
+        <Input id="fullName" placeholder="Full Name" />
+
+        <Label text="Contact No." />
+        <Input id="contactNo" placeholder="Contact No." />
+
+        
+        <Label text="Age Group" />
+        <Select id="ageGroup" selectedKey="None">
+          <items>
+            <core:Item key="None" text="None" />
+            <core:Item key="15to25" text="15 to 25" />
+            <core:Item key="25to35" text="25 to 35" />
+            <core:Item key="35to45" text="35 to 45" />
+            <core:Item key="45to55" text="45 to 55" />
+          </items>
+        </Select>
+
+
+
+      
+        <Label text="City" />
+        <Select id="city" selectedKey="None">
+          <items>
+            <core:Item key="None" text="None" />
+            <core:Item key="Dhaka" text="Dhaka" />
+            <core:Item key="Chattogram" text="Chattogram" />
+            <core:Item key="Khulna" text="Khulna" />
+            <core:Item key="Rajshahi" text="Rajshahi" />
+          </items>
+        </Select>
+
+
+
+        
+        <Label text="Gender" />
+        <RadioButtonGroup id="genderGroup" columns="3" selectedIndex="-1">
+          <buttons>
+            <RadioButton text="Male" />
+            <RadioButton text="Female"/>
+            <RadioButton text="Others"/>
+          </buttons>
+        </RadioButtonGroup>
+
+
+        <Label text="Address" />
+        <Input id="address" placeholder="Address" />
+
+        <Label text="Education Level" />
+        <Select id="educationLevel">
+          <items>
+            <core:Item key="None" text="None" />
+            <core:Item key="Primary" text="Primary" />
+            <core:Item key="Secondary" text="Secondary" />
+            <core:Item key="HighSchool" text="High School" />
+            <core:Item key="Graduate" text="Graduate" />
+          </items>
+        </Select>
+
+        
+      <Label text="Employment Status" />
+      <Select id="employmentStatus" selectedKey="">
+        <items>
+          <core:Item key="" text="None" />
+          <core:Item key="Employed" text="Employed" />
+          <core:Item key="Unemployed" text="Unemployed" />
+          <core:Item key="SelfEmployed" text="Self-employed" />
+          <core:Item key="Student" text="Student" />
+        </items>
+      </Select>
+        
+      <Label text="Languages Known" />
+      <VBox id="languagesKnownBox">
+        <CheckBox id="langBangla" text="Bangla" />
+        <CheckBox id="langChakma" text="Chakma" />
+        <CheckBox id="langMarma" text="Marma" />
+        <CheckBox id="langSadri" text="Sadri" />
+        <CheckBox id="langRohingya" text="Rohingya" />
+      </VBox>
+
+
+        <Label text="Skills to Learn" />
+        <MultiComboBox id="skillsToLearn">
+          <items>
+            <core:Item key="Beautician" text="Beautician/Makeup" />
+            <core:Item key="Childcare" text="Childcare/Babysitting" />
+            <core:Item key="Cleaning" text="Cleaning" />
+            <core:Item key="Cooking" text="Cooking" />
+            <core:Item key="Driving" text="Driving" />
+            <core:Item key="Electric" text="Electric Works" />
+            <core:Item key="Farming" text="Farming" />
+            <core:Item key="Masonry" text="Masonry" />
+            <core:Item key="Plumbing" text="Plumbing" />
+            <core:Item key="Tailoring" text="Tailoring or Sewing" />
+            <core:Item key="Teaching" text="Teaching/Tutoring" />
+          </items>
+        </MultiComboBox>
+
+        <Label text="Preferred Learning Mode" />
+        <Select id="preferredLearningMode">
+          <items>
+            <core:Item key="Online" text="Online" />
+            <core:Item key="Offline" text="Offline" />
+          </items>
+        </Select>
+
+        <Label text="Available Time" />
+        <TimePicker id="availableTime" />
+
+       
+        <Label text="Preferred Work Shift" />
+        <Select id="preferredWorkShift" selectedKey="None">
+          <items>
+            <core:Item key="None" text="None" />
+            <core:Item key="Morning" text="Morning" />
+            <core:Item key="Evening" text="Evening" />
+            <core:Item key="Hybrid" text="Hybrid" />
+          </items>
+        </Select>
+
+      <VBox alignItems="Center">
+          <Button text="Submit" press="onSubmit" type="Emphasized"/>
+      </VBox>
+        
+      </form:SimpleForm>
+    </ScrollContainer>
+    </content>
+  </Page>
+</mvc:View>

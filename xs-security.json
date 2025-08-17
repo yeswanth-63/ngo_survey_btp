@@ -1,0 +1,39 @@
+{
+  "xsappname": "skill-registration-app",
+  "tenant-mode": "dedicated",
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.User",
+      "description": "User can create registrations"
+    },
+    {
+      "name": "$XSAPPNAME.Admin1",
+      "description": "Admin1 can read filtered registrations"
+    },
+    {
+      "name": "$XSAPPNAME.Admin2",
+      "description": "Admin2 can read filtered registrations"
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "User",
+      "description": "User role",
+      "scope-references": ["$XSAPPNAME.User"]
+    },
+    {
+      "name": "Admin1",
+      "description": "Admin1 role",
+      "scope-references": ["$XSAPPNAME.Admin1"]
+    },
+    {
+      "name": "Admin2",
+      "description": "Admin2 role",
+      "scope-references": ["$XSAPPNAME.Admin2"]
+    }
+  ],
+  "attributes":[],
+  "authorities-inheritance":false
+}
+ 
+ 

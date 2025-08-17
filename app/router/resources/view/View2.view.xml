@@ -1,0 +1,54 @@
+<mvc:View controllerName="project1.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page title="UserList">
+        <headerContent>
+            <Button text="Download CSV" press="onDownloadCSV" type="Accept" icon="sap-icon://download" />
+        </headerContent>
+       <Table
+        id="surveyTable"
+        items="{/survey}"
+        inset="false"
+        headerText="Survey Submissions"
+        mode="None">
+
+        <columns>
+            <Column><Text text="Full Name" /></Column>
+            <Column><Text text="Contact No" /></Column>
+            <Column><Text text="Age Group" /></Column>
+            <Column><Text text="City" /></Column>
+            <Column><Text text="Gender" /></Column>
+            <Column><Text text="Address" /></Column>
+            <Column><Text text="Education Level" /></Column>
+            <Column><Text text="Employment Status" /></Column>
+            <Column><Text text="Languages Known" /></Column>
+            <Column><Text text="Skills to Learn" /></Column>
+            <Column><Text text="Preferred Learning Mode" /></Column>
+            <Column><Text text="Available Time" /></Column>
+            <Column><Text text="Preferred Work Shift" /></Column>
+        </columns>
+
+        <items>
+            <ColumnListItem>
+            <cells>
+                <Text text="{fullName}" />
+                <Text text="{contactNo}" />
+                <Text text="{ageGroup}" />
+                <Text text="{city}" />
+                <Text text="{gender}" />
+                <Text text="{address}" />
+                <Text text="{educationLevel}" />
+                <Text text="{employmentStatus}" />
+                <Text text="{languagesKnown}" />
+                <Text text="{skillsToLearn}" />
+                <Text text="{preferredLearningMode}" />
+                <Text text="{availableTime}" />
+                <Text text="{preferredWorkShift}" />
+            </cells>
+            </ColumnListItem>
+        </items>
+        </Table>
+
+        <Button text="SURVEY PAGE" press="onBack" type="Emphasized" />
+    </Page>
+</mvc:View>

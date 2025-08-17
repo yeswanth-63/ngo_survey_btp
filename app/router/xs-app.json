@@ -1,0 +1,15 @@
+{
+  "routes": [
+    {
+      "source": "^/srv/(.*)$",
+      "target": "$1",
+      "destination": "srv-api",
+      "csrfProtection": true
+    },
+    {
+      "source":"^/(.*)$",
+      "localDir":"resources"
+    }
+  ],
+  "welcomeFile": "/index.html"
+}
